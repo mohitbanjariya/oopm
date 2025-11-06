@@ -1,0 +1,28 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+#include<stdlib.h>
+struct student {
+    int roll;
+    char name[50];
+    
+};
+
+int main() {
+    struct student*ptr;
+    ptr=(struct student *)malloc(sizeof(struct student));
+    
+    if(ptr==NULL){
+        printf("memory allocation failed\n");
+        return 1;
+    }
+    printf("enter roll no:");
+    scanf("%d",&ptr->roll);
+    printf("enter name:");
+    scanf("%s",&ptr->name);
+    
+    printf("\n student record\n");
+    printf("roll %d\nname %s\n",ptr->roll,ptr->name);
+    
+    free(ptr);
+    return 0;
+}
